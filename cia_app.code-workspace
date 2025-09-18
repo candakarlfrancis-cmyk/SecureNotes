@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../sari_sari_store"
+		},
+		{
+			"path": "../HTML"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "HTML"
+	}
+}
